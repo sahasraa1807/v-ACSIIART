@@ -1,74 +1,84 @@
+
+
 <div align="center">
 
 # 💜 Taehyung ASCII Video Art
 
-**every frame of a video, rebuilt out of letters and symbols instead of pixels**
+**Every frame of a video, recreated using letters and symbols instead of pixels.**
 
-![preview](preview.gif)
+![Preview](preview.gif)
+
+*A creative Python project that transforms ordinary video into animated ASCII art.*
 
 </div>
 
 ---
 
-### ✨ what is this?
-A small coding art project that turns **any video** into ASCII art.
-You give it a video, it converts every frame into characters,
-and the whole clip plays back as moving text.
+## ✨ About the Project
 
-I made this one as a Taehyung edit 💜, but it works with **any video you
-import**: your own clips, a travel video, a dance, anything.
+What if a video wasn't made of pixels, but thousands of tiny characters?
 
-### 🎬 how it works
-1. 🎞️ the video is read frame by frame
-2. 🌗 each frame is converted to grayscale (light and dark values)
-3. 🔤 every small block of pixels becomes one character:
-   dark areas get dense characters, light areas get lighter ones
-4. 🖥️ the characters are put together as new frames and played back as a video
+This project transforms video frames into ASCII art. Each frame is converted into a composition of letters, numbers, and symbols. When these frames are played together, they recreate the original video's motion in a completely different visual style.
 
-### 🛠️ built with
-- [Python]
-- [library for reading video, e.g. OpenCV]
-- [library for images and output, e.g. Pillow / NumPy]
+I created this version using a Taehyung edit as a creative experiment 💜, but the project can be used with other videos too.
 
-### 🚀 how to use
+## 🎬 How It Works
+
+1. **Video Processing:** The video is read frame by frame using OpenCV.
+2. **Grayscale Conversion:** Each frame is converted into grayscale to determine brightness.
+3. **Character Mapping:** Pixel brightness is mapped to different ASCII characters.
+4. **Frame Generation:** Characters are arranged into a grid to recreate each frame.
+5. **Animation:** The generated ASCII frames are played together to create a moving video.
+
+## 🛠️ Built With
+
+- **Python** – Core programming language
+- **OpenCV** – Video and frame processing
+- **NumPy** – Array and pixel operations
+- **Pillow** – Image processing
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
 
 ```bash
-# 1. clone this repo
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
-
-# 2. install the requirements
-pip install -r requirements.txt
-
-# 3. run it on your own video
-python [your_script.py] [your_video_file]
+git clone https://github.com/sahasraa1807/v-ACSIIART.git
+cd v-ACSIIART
 ```
 
-Your converted video is saved in: `[output folder or file name]`
+### 2. Install dependencies
 
-### 🎛️ things you can change
-- [character set, e.g. dense or simple]
-- [output width: more characters means more detail]
-- [black and white or colour output]
+Make sure you have Python installed.
 
-*(keep only what your code really supports)*
+```bash
+pip install -r requirements.txt
+```
 
-### 📸 examples
-| video | result |
-|---|---|
-| Taehyung 💜 | ![taehyung](examples/taehyung.gif) |
-| [add another] | ![example](examples/example2.gif) |
+### 3. Run the project
 
-### 📝 note
-This is a fan-made art project for learning and fun, and it isn't
-affiliated with or endorsed by anyone shown in the examples. Videos belong
-to their owners, so I haven't included any original footage in this repo.
-Please only convert videos you have the right to use.
+```bash
+python your_script.py
+```
+
+Replace `your_script.py` with the actual Python script filename.
+
+## 🎛️ Experiment With It
+
+Some ways to explore and customize the project:
+
+- **Character Set:** Experiment with different characters to create different textures.
+- **Resolution:** Change the output width to control the level of detail.
+- **Visual Style:** Experiment with grayscale and coloured ASCII output, if supported by the script.
+
+## 📝 Disclaimer
+
+This is a fan-made creative coding project created for learning and experimentation. It is not affiliated with, endorsed by, or officially connected to Taehyung or his representatives.
+
+All original video footage belongs to its respective owners. Please only use videos you own or have permission to process.
 
 ---
 
 <div align="center">
 
-*made with 💜 by [Shravani](https://www.instagram.com/shraisqt)*
-
 </div>
+
